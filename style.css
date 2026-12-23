@@ -27,3 +27,4 @@ ul.emoji li { display: flex; gap: 10px; }
 ul.emoji li > span { flex: 0 0 1.5em; }
 .more { color: var(--muted); font-size: 0.95rem; margin-top: 6px; }
 footer { color: var(--muted); font-size: 0.85rem; text-align: center; margin-top: 48px; }
+.lede { color: var(--muted); margin: 0 0 12px; font-size: 0.97rem; }
